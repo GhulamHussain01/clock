@@ -1,0 +1,121 @@
+/* @font-face {
+    font-family: 'MyDigitalFont'; /* Aap koi bhi naam de sakte hain 
+    src: url('lcd_at_t_phone_time_date.zip') format(''); 
+} */
+      
+@import url('https://fonts.cdnfonts.com/css/digital-7-mono');
+
+
+
+
+body {
+    background-color: #0b0b0b;
+    /* Dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.clock-border {
+    position: relative;
+    padding: 40px 60px;
+    border-radius: 45px;
+    /* Gradient Border Effect */
+    border: 4px solid transparent;
+    background: linear-gradient(#0b0b0b, #0b0b0b) padding-box,
+        linear-gradient(to right, #ff758c, #ff7eb3, #70f3ff) border-box;
+
+    /* Outer Glow */
+    box-shadow: 0 0 25px rgba(255, 117, 140, 0.3);
+    text-align: center;
+}
+
+.clock-container {
+
+    background-color: rgb(28, 28, 29);
+    padding: 50px;
+}
+
+.time-display {
+   font-family: 'Digital-7 Mono', sans-serif;
+    font-size: 90px;
+    font-weight: bold;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    /* Gradient Text Effect */
+    background: linear-gradient(to bottom, #ffffff 40%, #d62127 90%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 10px rgba(255, 154, 158, 0.5));
+}
+
+.ampm {
+    font-size: 20px;
+    margin-left: 10px;
+    -webkit-text-fill-color: #ff9a9e;
+    /* Pinkish color for AM */
+}
+
+.brand-box {
+    position: absolute;
+    bottom: -10px;
+    /* Border ke beech mein set karne ke liye */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0b0b0b;
+    padding: 0 15px;
+}
+
+.brand-text {
+    color: #ffffff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+/* Mobile Devices ke liye (Screen 600px se choti ho) */
+@media (max-width: 600px) {
+
+    .clock-border {
+        padding: 20px 30px;
+        /* Padding kam kar di taaki mobile screen par fit aaye */
+        border-radius: 30px;
+        width: 85%;
+        /* Mobile par container ki width fix kar di */
+    }
+
+    .time-display {
+        font-size: 45px;
+        /* Font size chota kar diya */
+        gap: 5px;
+        justify-content: center;
+    }
+
+    .ampm {
+        font-size: 14px;
+        /* AM/PM ka size bhi kam kar diya */
+        margin-left: 5px;
+    }
+
+    .brand-text {
+        font-size: 9px;
+        /* Bottom text ko chota kiya */
+        letter-spacing: 1px;
+    }
+}
+
+/* Bohat chote mobiles ke liye (Screen 360px se choti ho) */
+@media (max-width: 360px) {
+    .time-display {
+        font-size: 35px;
+    }
+
+    .clock-border {
+        padding: 15px 20px;
+    }
+}
